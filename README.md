@@ -15,3 +15,18 @@ A simple rule-based chatbot built using Python.
 
 ```bash
 python chatbot.py
+
+Example
+
+You: hello
+Bot: Hi there! How can I help you?
+
+You: what is ai
+Bot: AI means Artificial Intelligence.
+
+You: bye
+Bot: Goodbye!
+
+Author
+
+Anu Kripa
